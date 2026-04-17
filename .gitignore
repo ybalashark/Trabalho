@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+*.user
+
+# dotnet tools
+.dotnet/
+
+# NuGet
+*.nupkg
+packages/
+
+# Migrations (opcional - remova esta linha se quiser versionar as migrations)
+Migrations/
+
+# OS
+.DS_Store
+Thumbs.db
